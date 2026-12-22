@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CyberShield helps you learn cybersecurity and practise safer digital habits through lessons, quizzes and interactive scenarios.">
+  <meta name="theme-color" content="#090f1e">
+  <title>CyberShield | Digital Safety Starts Here</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#dashboard" aria-label="CyberShield home">
+        <span class="brand-mark">⌑</span><span>Cyber<span class="brand-accent">Shield</span></span>
+      </a>
+      <div class="side-label">WORKSPACE</div>
+      <nav class="nav-list" aria-label="Main navigation">
+        <button class="nav-link active" data-view="dashboard"><span>◫</span> Overview</button>
+        <button class="nav-link" data-view="learn"><span>▤</span> Learning centre</button>
+        <button class="nav-link" data-view="quiz"><span>✧</span> Knowledge quiz</button>
+        <button class="nav-link" data-view="scenarios"><span>⌁</span> Spot the threat</button>
+        <button class="nav-link" data-view="password"><span>♙</span> Password safety</button>
+        <button class="nav-link" data-view="checklist"><span>✓</span> Safety checklist</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="side-help-icon">?</div>
+        <div><strong>Stay cyber smart</strong><small>Pause. Think. Verify.</small></div>
+      </div>
+      <div class="sidebar-foot">CYBERSHIELD · LEARN SAFELY</div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Toggle navigation">☰</button>
+        <div class="breadcrumb">Workspace <span>/</span> <strong id="pageName">Overview</strong></div>
+        <div class="top-actions">
+          <span class="status-dot"></span><span class="online-label">Learning mode</span>
+          <div class="avatar">CS</div>
+        </div>
+      </header>
+
+      <div class="content">
+        <section class="view active" id="dashboard">
+          <div class="welcome-row">
+            <div>
+              <div class="eyebrow"><span class="eyebrow-line"></span> YOUR DIGITAL SAFETY HUB</div>
+              <h1>Build safer habits.<br><span class="gradient-text">Stay one step ahead.</span></h1>
+              <p class="hero-copy">Small actions make a big difference. Learn to recognise online risks and protect what matters.</p>
+              <button class="primary-btn" data-go="learn">Explore learning centre <span>↗</span></button>
+            </div>
+            <div class="hero-art" aria-label="Cybersecurity shield illustration">
+              <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+              <div class="shield-glow"></div><div class="hero-shield">⬡<span>✓</span></div>
+              <span class="float-tag tag-one">● PRIVACY</span><span class="float-tag tag-two">✦ PROTECTED</span>
+            </div>
+          </div>
+
+          <div class="section-heading"><div><h2>Your progress</h2><p>A snapshot of your cybersecurity learning journey.</p></div><span class="muted-tag">SAVED ON THIS DEVICE</span></div>
+          <div class="stats-grid">
+            <article class="stat-card"><div class="stat-top"><span>Knowledge points</span><span class="stat-icon purple">✧</span></div><strong id="pointsStat">0</strong><small>Earn points by completing quizzes</small></article>
+            <article class="stat-card"><div class="stat-top"><span>Quizzes completed</span><span class="stat-icon blue">▤</span></div><strong id="quizStat">0</strong><small>Keep practising your skills</small></article>
+            <article class="stat-card"><div class="stat-top"><span>Lessons explored</span><span class="stat-icon teal">◈</span></div><strong id="lessonStat">0</strong><small>Knowledge grows one topic at a time</small></article>
+            <article class="stat-card"><div class="stat-top"><span>Safety tasks</span><span class="stat-icon green">✓</span></div><strong id="taskStat">0/6</strong><small>Good habits add up</small></article>
+          </div>
+
+          <div class="dashboard-grid">
+            <article class="panel progress-panel">
+              <div class="panel-heading"><div><h3>Learning progress</h3><p>Your completed activities</p></div><span class="mini-chip">OVERVIEW</span></div>
+              <div class="progress-layout"><div class="progress-ring" id="progressRing"><div><strong id="progressPercent">0%</strong><small>COMPLETE</small></div></div><div class="progress-details"><div><span class="legend-dot blue-dot"></span> Lessons explored <strong id="progressLessons">0 / 6</strong></div><div><span class="legend-dot purple-dot"></span> Safety tasks <strong id="progressTasks">0 / 6</strong></div><div><span class="legend-dot teal-dot"></span> Quiz attempts <strong id="progressQuizzes">0</strong></div></div></div>
+            </article>
+            <article class="panel tip-panel"><div class="tip-label"><span>✦</span> TIP OF THE DAY</div><h3>Think before you click.</h3><p>Unexpected messages that create urgency are a common warning sign. Verify the sender using a trusted channel before taking action.</p><button class="text-btn" data-go="scenarios">Practise spotting threats <span>→</span></button></article>
+          </div>
+          <div class="section-heading compact-heading"><div><h2>Pick up a skill</h2><p>Choose a topic and strengthen your digital instincts.</p></div></div>
+          <div class="topic-grid" id="dashboardTopics"></div>
+        </section>
+
+        <section class="view" id="learn">
+          <div class="page-intro"><div class="eyebrow"><span class="eyebrow-line"></span> LEARN THE ESSENTIALS</div><h1>Learning <span class="gradient-text">centre.</span></h1><p>Understand common cyber threats and the practical steps that help keep your information safe.</p></div>
+          <div class="filter-row"><span class="muted-tag">6 CORE TOPICS</span><span class="subtle-copy">Select a topic to explore its guide.</span></div>
+          <div class="lesson-grid" id="lessonGrid"></div>
+          <article class="callout"><div class="callout-icon">✦</div><div><strong>Remember the 3-step rule</strong><p>Pause when something feels unusual, verify through a trusted source, and report suspicious activity to the relevant platform or organisation.</p></div></article>
+        </section>
+
+        <section class="view" id="quiz">
+          <div class="page-intro"><div class="eyebrow"><span class="eyebrow-line"></span> TEST YOUR KNOWLEDGE</div><h1>Cyber safety <span class="gradient-text">quiz.</span></h1><p>Choose the best answer, learn from the explanation and build your confidence.</p></div>
+          <div id="quizStart" class="quiz-start panel">
+            <div class="quiz-emblem">✧</div><div class="mini-chip">10 QUESTIONS · MIXED TOPICS</div><h2>Ready to level up?</h2><p>Explore phishing, passwords, privacy, device security and safe browsing. Your score is saved on this device.</p>
+            <div class="quiz-meta"><span>◷ About 5 minutes</span><span>✦ 10 points per correct answer</span></div>
+            <button class="primary-btn" id="startQuiz">Start quiz <span>→</span></button>
+          </div>
+          <div id="quizPlay" class="panel quiz-play hidden">
+            <div class="quiz-progress-top"><span id="questionCounter">QUESTION 1 OF 10</span><span id="quizScoreLive">0 POINTS</span></div>
+            <div class="thin-track"><div id="quizProgressBar"></div></div>
+            <div class="question-topic" id="questionTopic">PHISHING</div>
+            <h2 id="questionText">Question goes here</h2>
+            <div class="answer-list" id="answerList"></div>
+            <div id="answerFeedback" class="feedback hidden"></div>
+            <div class="quiz-footer"><span id="answerStatus">Select one answer to continue.</span><button class="primary-btn" id="nextQuestion" disabled>Next question →</button></div>
+          </div>
+          <div id="quizResult" class="panel quiz-result hidden"></div>
+        </section>
+
+        <section class="view" id="scenarios">
+          <div class="page-intro"><div class="eyebrow"><span class="eyebrow-line"></span> REAL-WORLD AWARENESS</div><h1>Spot the <span class="gradient-text">threat.</span></h1><p>Review fictional digital situations and identify the safest response. These examples are for awareness training.</p></div>
+          <div class="scenario-layout"><div class="scenario-list" id="scenarioList"></div><article class="panel scenario-detail" id="scenarioDetail"><div class="scenario-placeholder">⌁</div><h2>Choose a scenario</h2><p>Select a situation to inspect its warning signs and learn the safest next step.</p></article></div>
+        </section>
+
+        <section class="view" id="password">
+          <div class="page-intro"><div class="eyebrow"><span class="eyebrow-line"></span> PROTECT YOUR ACCOUNTS</div><h1>Password <span class="gradient-text">safety.</span></h1><p>Learn what makes a password more resilient. Your input is checked locally and is never saved or sent anywhere.</p></div>
+          <div class="password-layout"><article class="panel password-panel"><div class="panel-heading"><div><h3>Strength estimator</h3><p>Try a sample phrase or a password you do not use anywhere.</p></div><span class="lock-badge">♙ LOCAL ONLY</span></div>
+            <label class="field-label" for="passwordInput">Enter a test password</label><div class="password-input-wrap"><input id="passwordInput" type="password" autocomplete="off" placeholder="Type a test password"><button id="togglePassword" class="show-btn" type="button">Show</button></div>
+            <div class="strength-head"><span>Estimated strength</span><strong id="strengthLabel">Not checked</strong></div><div class="strength-bars"><i></i><i></i><i></i><i></i></div>
+            <p class="password-feedback" id="passwordFeedback">Enter a test password to see general guidance.</p>
+            <div class="privacy-note">🔒 <span><strong>Your privacy matters.</strong> This tool runs in your browser. Do not enter a password you currently use or share it with anyone.</span></div>
+          </article>
+          <article class="panel tips-panel"><h3>Build a stronger passphrase</h3><div class="tip-step"><span>01</span><div><strong>Make it long</strong><p>Use a longer, memorable phrase rather than a short predictable password.</p></div></div><div class="tip-step"><span>02</span><div><strong>Keep it unique</strong><p>Use a different password for every important account.</p></div></div><div class="tip-step"><span>03</span><div><strong>Use a password manager</strong><p>A reputable manager can help create and store unique passwords.</p></div></div><div class="tip-step"><span>04</span><div><strong>Turn on MFA</strong><p>Multi-factor authentication adds another layer of protection.</p></div></div></article></div>
+        </section>
+
+        <section class="view" id="checklist">
+          <div class="page-intro"><div class="eyebrow"><span class="eyebrow-line"></span> MAKE SAFETY A HABIT</div><h1>Digital safety <span class="gradient-text">checklist.</span></h1><p>Mark the protective habits you have completed. Your checklist is saved locally on this device.</p></div>
+          <div class="checklist-layout"><article class="panel checklist-panel"><div class="panel-heading"><div><h3>Your safety routine</h3><p>Small steps. Stronger protection.</p></div><span class="mini-chip" id="checklistCount">0 OF 6 DONE</span></div><div class="checklist-progress"><div id="checklistBar"></div></div><div id="checklistItems"></div></article><article class="panel checklist-side"><div class="check-big">✓</div><h3>Security is a habit, not a one-time task.</h3><p>Review your settings regularly, stay alert to new scams and keep your devices updated.</p><button class="secondary-btn" id="resetChecklist">Reset checklist</button></article></div>
+        </section>
+
+        <footer class="footer"><span>© 2026 CyberShield · Cybersecurity awareness project</span><span>Learn responsibly. Browse confidently.</span></footer>
+      </div>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="js/storage.js"></script>
+  <script src="js/quiz.js"></script>
+  <script src="js/scenarios.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
